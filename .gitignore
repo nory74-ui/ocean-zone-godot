@@ -1,0 +1,9 @@
+# Godot 4 generated cache & build artifacts
+.godot/
+build/
+*.translation
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
+*.log
